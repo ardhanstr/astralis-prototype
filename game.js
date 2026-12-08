@@ -1220,7 +1220,8 @@ function updatePlayer(dt) {
   if (p.moving) {
     mx /= Math.max(1, len); mz /= Math.max(1, len);
     const sin = Math.sin(camYaw), cos = Math.cos(camYaw);
-    const wx = mx * cos - mz * sin, wz = mx * sin + mz * cos;
+    // gerak relatif kamera: kanan layar = (cos, -sin), maju layar = (-sin, -cos)
+    const wx = mx * cos + mz * sin, wz = -mx * sin + mz * cos;
     const sp = p.s.speed * p.speedMul;
     p.pos.x += wx * sp * dt;
     p.pos.z += wz * sp * dt;

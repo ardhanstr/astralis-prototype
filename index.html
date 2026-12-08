@@ -82,7 +82,7 @@
   /* ---------- touch UI ---------- */
   #touch-ui { position:fixed; inset:0; pointer-events:none; z-index:12; display:none; }
   #touch-ui.on { display:block; }
-  #joystick { position:absolute; left:22px; bottom:96px; width:124px; height:124px; border-radius:50%; background:rgba(255,255,255,.08); border:2px solid rgba(255,255,255,.25); pointer-events:auto; }
+  #joystick { position:absolute; left:22px; bottom:96px; width:124px; height:124px; border-radius:50%; background:rgba(255,255,255,.08); border:2px solid rgba(255,255,255,.25); pointer-events:auto; touch-action:none; }
   #joy-knob { position:absolute; left:50%; top:50%; width:54px; height:54px; border-radius:50%; background:rgba(255,255,255,.35); border:2px solid rgba(255,255,255,.5); transform:translate(-50%,-50%); }
   #touch-skills { position:absolute; right:14px; bottom:96px; display:flex; flex-direction:column; gap:8px; pointer-events:auto; align-items:flex-end; }
   .t-row { display:flex; gap:8px; }
